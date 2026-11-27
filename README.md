@@ -1,10 +1,11 @@
-# MeshHopper für MeshCore
+# MeshHopper – MeshCore-Bot
 
 Aktueller öffentlicher Entwicklungsstand: **Version 3.1**.
 
-MeshHopper ist ein Ping- und Testbot für MeshCore. Er beantwortet
-`ping`- und `test`-Anfragen automatisch mit einem kompakten
-Empfangsbericht. Dieser enthält die Anzahl der Hops (Weiterleitungsschritte),
+MeshHopper ist ein erweiterbarer Bot für MeshCore. Er bietet Empfangsberichte,
+Abfragen des Empfangswegs, eine Kanalübersicht, Hilfe, Versionsauskunft und
+kurze Dialogantworten. `ping`- und `test`-Anfragen beantwortet er automatisch
+mit einem kompakten Empfangsbericht. Dieser enthält die Anzahl der Hops (Weiterleitungsschritte),
 den SNR (Signal-Rausch-Abstand) am Monitor und den aus den Empfangsdaten
 erkennbaren Weg über Repeater (weiterleitende Funkstationen). So lässt sich
 nachvollziehen, wie eine Anfrage am Monitor angekommen ist und welche
